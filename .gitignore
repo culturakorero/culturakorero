@@ -109,3 +109,41 @@ coverage/
 *.local
 *.pid
 *.seed
+
+# ---- Additional Python tooling ----
+.python-version
+pip-wheel-metadata/
+site-packages/
+
+# ---- Frontend environment files ----
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ---- Local certificates and TLS ----
+certs/
+certificates/
+ssl/
+*.csr
+
+# ---- Infrastructure as Code ----
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# ---- Security scanning and tooling ----
+.bandit
+.safety/
+.semgrep/
+.snyk
+
+# ---- Additional temporary files ----
+*.tmp
+*.temp
+*.orig
+*.rej
