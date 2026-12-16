@@ -1,0 +1,111 @@
+# ==========================================
+# CULTURAKŌRERO - GITIGNORE
+# Next.js / TypeScript / Python / FastAPI
+# ==========================================
+
+# ---- Environment variables and secrets ----
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Python testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.pyright/
+
+# ---- Node.js / Next.js ----
+node_modules/
+.next/
+out/
+build/
+dist/
+.turbo/
+.vercel/
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ---- Databases and local data ----
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.bak
+*.backup
+
+# Database backups and local exports
+database/backups/
+database/local-data/
+
+# ---- Private or temporary media ----
+uploads/
+private-uploads/
+tmp/
+temp/
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Operating systems ----
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---- IDEs and editors ----
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+
+# ---- Test and generated output ----
+test-results/
+playwright-report/
+coverage/
+.nyc_output/
+
+# ---- Local development files ----
+*.local
+*.pid
+*.seed
